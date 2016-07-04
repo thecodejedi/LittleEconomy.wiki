@@ -5,7 +5,7 @@ Welcome to the Little Economy wiki!
 There are multiple ways of winning. Every way has it's different ways of playing
 
 **The Conquerer**<br/>
-Be the last company in the country
+Be the last company in the country, which is very unlikely
 
 **The Monopoly**<br/>
 Be 5x Bigger (Revenue) as the 2nd biggest company in one industry
