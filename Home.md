@@ -39,3 +39,4 @@ In Little Economy creating Products mean getting to know how the product is manu
 
 Most economic simulations do not care about the best before date or that products are produced in batches. In Little Economy every day a coupe of batches is produced, having unique properties depending on the resources used, the happiness of the worker, the manufacturing process and some local events. This is leading to the simple conclusion that you can not store milk for 4 month and that a Smartphone will get outdated after a couple of years. Producing more than your customers are buying does not always mean that you have enough for the future. A solid production line and good import contracts are your way to do successful business. 
 Your customer are going to demand a color TV!
+
