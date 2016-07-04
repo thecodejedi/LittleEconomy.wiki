@@ -24,6 +24,12 @@ You definitely can not start by doing all of it... Create your supply chains, in
 Have you produced your good in a sustainable way, is your company still using those old plants, are your workers happy?
 Try figuring out what a market driven by demand & supply really needs and make your daddy proud!
 
+# Goals of the Game
+* Teach a birdseye view of economics
+* Rais interest in how products are produced
+* Demonstrate how Marketing can change the view on a product
+* Having the player rethink it's position as customer in our modern society
+
 # Why should you love this game?
 Understanding Economics is not that easy. Most economic games focus on domination of the market by overtaking all their opponents ending in being the only company left. 
 Little Economy challenges you to do business with other companies instead of fighting them to extinction.
