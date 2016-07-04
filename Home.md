@@ -11,7 +11,7 @@ Be the last company in the country
 Be 5x Bigger (Revenue) as the 2nd biggest company in one industry
 
 **The Umbrella**<br/>
-Own at least 50% of all Companies in your country
+Own at least 30% of all Companies in your country
 
 **The Trustworthy**<br/>
 Own a Make which is rated 10x higher than the 2nd larges in the industry
