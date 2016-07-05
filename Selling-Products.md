@@ -2,14 +2,28 @@
 The Customer type describe which properties of a Product are important for this Customer
 
 ## Broke AF
+Does not have any money.
+Therefore is not interested in High Quality Products and does not buy any Luxury Products
 
 ## Student with rich Parents
+Does have a decent amount of money.
+Is interested in the sustainabily of Products but the prices doesn't matter that much.
+Does not buy any Luxury Products.
 
 ## Labourer
+Does have decent amount of money.
+Is interested in the best ratio sustainability & quality over the price.
+Does not buy Luxury Products
 
 ## Employee
+Does have decent amount of money.
+Is interested in the best ratio quality & price over the sustainability.
+Does buy Luxury Products
 
 ## Manager
+Does have a lot of money.
+Is interested in the Quality of the product.
+Does buy Luxury Products.
 
 # Product Modifiers 
 Modifiers describe how likely it is for a particular Group of customers to buy your product.
