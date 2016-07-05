@@ -5,6 +5,9 @@ The Size can be defined during setup of the game.
 The map is shaped rectangular and the map is also separated rectangular.
 The camera can be moved around freely.
 
+Every tile can contain one Building of one company. 
+Buying Buildings can only be done if you don't have a building already in that tile. The selling company than can build a building in that tile again.
+
 The player can decide between 2 different views on the map:
 * 3D graphic mode with Buildings etc
 * Resource View, which shows all the natural resources on the map
