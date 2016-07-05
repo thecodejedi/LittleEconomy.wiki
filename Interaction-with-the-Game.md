@@ -32,7 +32,7 @@ Nothing can be built here
 
 # Buildings
 ## Create a new building
-The player has to option to create a new Building by selecting the Building type from the menu. He has to select a valid spot for this Building Type. Every Building type needs different values from the Tile where they can be placed.
+The player has to option to create a new Building by selecting the Building type from the menu. He has to select a valid spot for this Building Type. Every Building type needs different values from the Tile where they can be placed. If the company already owns a building in that tile it can not create a new one there.
 
 ## Removing buildings
 Every owned building can be removed by paying a destruction fee.
